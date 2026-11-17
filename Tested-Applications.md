@@ -6,4 +6,5 @@
 | VCV Rack Free| 2.6.6 | MacOS 27.2.1 | Jumpy values |
 |Reflection|  |  | Crash |
 |Element|  |  | Crash |
+|Bitwig Studio Lite| | Working |
 
